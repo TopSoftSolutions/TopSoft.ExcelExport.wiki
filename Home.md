@@ -1,7 +1,7 @@
 ### Welcome to the `TopSoft.ExcelExport` wiki!
 
 We believe that exporting relatively complex data to excel isn't as easy it seems. Developing data export solutions is a common task in our company(TopSoft Solutions Center). But every time, every programmer was wiring it in his own style and every time we were inventing a bike. 
-Here i want to share "the bike" we invented during our last project.
+Here I want to share "the bike" we invented during our last project.
 
 Let's start.
 
