@@ -8,6 +8,7 @@ Let's start.
 We have some complex data. We need this data to be exported to Excel. As we know Excel documents consist from rows and columns. It means that for our data we should define models that must represent row of Excel ( not row of table in database ). 
 
 But we should not forget about one more thing. Right ! Columns. Our model should define mapping from properties to Excel columns. Here CellData attribute comes for help . This attribute adds mappings to columns, defines font size, color and does lot of other useful things. 
+
 So, **Step 1**.
 
 + Define Models that represent Excel rows and add excel-specific attributes to properties.
