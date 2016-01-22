@@ -10,6 +10,19 @@ About what we forget ? Right ! Columns. Our model should define mapping from pro
 
 1. Define Models that represent Excel rows and add excel-specific attributes to properties.
 
+I think you guess second step. Yes !
 
+2. Populate data to our newly crated models.
 
+Now interesting part comes. Although we have excel columns where our properties must be set we cant set them without specifying row. We must specify row number every time we render our model. It allow us to render multiple models in same row, skip row and so on....
 
+3. Iterate through our Data Models and render them specifying rows.
+
+Following this rules we believe that always will get best result of exporting data to excel and code will not be confusing as usually. 
+
+Fun part is that we never care how to insert row, cell, set font color, size....all this is under hood.
+
+One time more:
+1. Define Models that represent Excel rows and add excel-specific attributes to properties.
+2. Populate data to our newly crated models.
+3. Iterate through our Data Models and render them specifying rows.
