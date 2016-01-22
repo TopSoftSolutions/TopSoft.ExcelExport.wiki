@@ -24,6 +24,7 @@ Following this rules we believe that always will get best result of exporting da
 Fun part is that we never care how to insert row, cell, set font color, size....all this is under hood.
 
 One time more:
+
 1. Define Models that represent Excel rows and add excel-specific attributes to properties.
 2. Populate data to our newly crated models.
 3. Iterate through our Data Models and render them specifying rows.
